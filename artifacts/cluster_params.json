@@ -1,0 +1,14 @@
+{
+    "selected_features": [
+        "python_score",
+        "sql_score",
+        "communication",
+        "problem_solving"
+    ],
+    "scaling_method": "StandardScaler",
+    "pca_components": 2,
+    "pca_variance_explained": 0.9860127371227808,
+    "chosen_k": 2,
+    "silhouette_score": 0.5125964169453232,
+    "seed": 42
+}
